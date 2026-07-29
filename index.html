@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sehoon Park — Data &amp; Survey Analyst</title>
+<meta name="description" content="Portfolio of survey design, panel analytics, and data-cleaning work — worked demos and real anonymized case studies.">
+<meta name="author" content="Sehoon Park">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Sehoon Park — Data & Survey Analyst">
+<meta property="og:description" content="Freelance data and survey analyst. Survey design, regression and panel analytics, data cleaning and automation — worked demos and real anonymized case studies.">
+<meta property="og:url" content="https://love2wisdom.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://love2wisdom.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>&#128202;</text></svg>">
+<style>
+  html{-webkit-text-size-adjust:100%;}
+  img{max-width:100%;height:auto;}
+</style>
+</head>
+<body>
+<style>
+  :root{
+    --paper:#f3f4f1;
+    --paper-raised:#ffffff;
+    --ink:#171a16;
+    --ink-soft:#4b5148;
+    --ink-faint:#787f74;
+    --line:#d9d9d0;
+    --line-strong:#b9bbb0;
+    --accent:#a35a2d;
+    --accent-soft:#e8d6c4;
+    --teal:#3f6d5e;
+    --teal-soft:#dbe6df;
+    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "URW Palladio", P052, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Consolas", monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#15181a; --paper-raised:#1c2023; --ink:#e9e7e0; --ink-soft:#a9ada2; --ink-faint:#767c78;
+      --line:#33383a; --line-strong:#454c4e; --accent:#dd9257; --accent-soft:#3a2c1f;
+      --teal:#7cb1a0; --teal-soft:#20302b;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#15181a; --paper-raised:#1c2023; --ink:#e9e7e0; --ink-soft:#a9ada2; --ink-faint:#767c78;
+    --line:#33383a; --line-strong:#454c4e; --accent:#dd9257; --accent-soft:#3a2c1f;
+    --teal:#7cb1a0; --teal-soft:#20302b;
+  }
+  :root[data-theme="light"]{
+    --paper:#f3f4f1; --paper-raised:#ffffff; --ink:#171a16; --ink-soft:#4b5148; --ink-faint:#787f74;
+    --line:#d9d9d0; --line-strong:#b9bbb0; --accent:#a35a2d; --accent-soft:#e8d6c4;
+    --teal:#3f6d5e; --teal-soft:#dbe6df;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans);
+    line-height:1.55; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:840px; margin:0 auto; padding:0 24px 80px;}
+
+  /* ---- masthead ---- */
+  .masthead{padding:60px 0 36px; border-bottom:2px solid var(--ink);}
+  .name{
+    font-family:var(--serif); font-weight:400; font-size:clamp(30px,4.4vw,44px);
+    line-height:1.12; margin:0 0 4px; text-wrap:balance;
+  }
+  .title{
+    font-family:var(--mono); font-size:13px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--accent); margin:0 0 20px;
+  }
+  .positioning{
+    font-size:17px; color:var(--ink-soft); max-width:600px; margin:0 0 24px;
+  }
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px;}
+  .chip{
+    font-family:var(--mono); font-size:12px; padding:5px 11px; border-radius:100px;
+    border:1px solid var(--line-strong); color:var(--ink-soft); background:var(--paper-raised);
+  }
+  .availability{
+    display:flex; align-items:center; gap:9px; font-size:13.5px; color:var(--ink-soft);
+  }
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--teal); flex:none;}
+
+  /* ---- section scaffolding ---- */
+  section{padding:48px 0; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .section-label{
+    font-family:var(--mono); font-size:12px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--ink-faint); margin:0 0 8px;
+  }
+  h2{
+    font-family:var(--serif); font-weight:400; font-size:27px; margin:0 0 8px; text-wrap:balance;
+  }
+  .section-dek{font-size:14.5px; color:var(--ink-soft); max-width:600px; margin:0 0 28px;}
+
+  /* ---- track A: demo cards ---- */
+  .demo-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  @media (max-width:640px){ .demo-grid{grid-template-columns:1fr;} }
+  .demo-card{
+    display:flex; flex-direction:column; border:1px solid var(--line); border-top:3px solid var(--teal);
+    border-radius:4px; padding:20px 20px 22px; background:var(--paper-raised); text-decoration:none; color:inherit;
+    transition:border-color .15s ease;
+  }
+  .demo-card:hover{border-color:var(--teal); border-top-color:var(--teal);}
+  .demo-card .tag{
+    font-family:var(--mono); font-size:11px; color:var(--teal); text-transform:uppercase; letter-spacing:.06em;
+    margin-bottom:8px;
+  }
+  .demo-card h3{font-family:var(--sans); font-size:16px; font-weight:650; margin:0 0 8px;}
+  .demo-card p{font-size:13.5px; color:var(--ink-soft); margin:0 0 14px; flex:1;}
+  .demo-card .go{
+    font-family:var(--mono); font-size:12px; color:var(--accent);
+  }
+
+  /* ---- track B: case studies ---- */
+  .case{
+    border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:4px;
+    background:var(--paper-raised); padding:26px 26px 24px; margin-bottom:20px;
+  }
+  .case:last-child{margin-bottom:0;}
+  .case .kicker{
+    font-family:var(--mono); font-size:11px; color:var(--accent); text-transform:uppercase;
+    letter-spacing:.06em; margin-bottom:8px;
+  }
+  .case h3{font-family:var(--serif); font-weight:400; font-size:20px; margin:0 0 4px; text-wrap:balance;}
+  .case .stats{font-family:var(--mono); font-size:12.5px; color:var(--ink-faint); margin-bottom:16px;}
+  .case dl{display:grid; grid-template-columns:100px 1fr; gap:8px 16px; margin:0;}
+  @media (max-width:560px){ .case dl{grid-template-columns:1fr;} }
+  .case dt{
+    font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.05em;
+    color:var(--ink-faint); padding-top:2px;
+  }
+  .case dd{margin:0 0 4px; font-size:14.5px; color:var(--ink);}
+  .case .tags{display:flex; flex-wrap:wrap; gap:7px; margin-top:16px;}
+  .case .tags span{
+    font-family:var(--mono); font-size:11px; padding:4px 10px; border-radius:100px;
+    border:1px solid var(--line-strong); color:var(--ink-soft);
+  }
+
+  /* ---- methods strip ---- */
+  .methods{display:flex; flex-wrap:wrap; gap:10px;}
+  .methods span{
+    font-family:var(--mono); font-size:12.5px; padding:7px 14px; border-radius:4px;
+    background:var(--teal-soft); color:var(--teal);
+  }
+
+  footer{padding:36px 0 0; font-size:13px; color:var(--ink-faint);}
+  footer p{margin:0 0 6px; max-width:600px;}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <h1 class="name">Sehoon Park</h1>
+    <p class="title">Data &amp; Survey Analyst</p>
+    <p class="positioning">I turn messy survey and business data into decision-ready reports — the same rigor I use for peer-reviewed research, delivered on a freelance timeline.</p>
+    <div class="chips">
+      <span class="chip">Python</span>
+      <span class="chip">R</span>
+      <span class="chip">Excel</span>
+      <span class="chip">Survey Design</span>
+      <span class="chip">Panel Econometrics</span>
+      <span class="chip">Text Mining</span>
+    </div>
+    <div class="availability"><span class="dot"></span> Available for freelance data-analysis work — async communication, fast turnaround.</div>
+  </header>
+
+  <section id="demos">
+    <p class="section-label">See how I work</p>
+    <h2>Worked demos, start to finish</h2>
+    <p class="section-dek">Two fully transparent walkthroughs on synthetic data — every cleaning decision and every statistical choice shown, not just the output.</p>
+    <div class="demo-grid">
+      <a class="demo-card" href="https://claude.ai/code/artifact/9ffc6125-3584-4dfe-8665-afb8793b3ca9" target="_blank" rel="noopener">
+        <p class="tag">Data cleaning</p>
+        <h3>E-commerce sales — cleaning and analysis</h3>
+        <p>A messy 1,400-row order dataset — duplicates, missing prices, inconsistent category labels, extreme outliers — cleaned with documented, defensible choices, then broken down into a full revenue and segment analysis.</p>
+        <span class="go">View the full walkthrough →</span>
+      </a>
+      <a class="demo-card" href="https://claude.ai/code/artifact/9ffc6125-3584-4dfe-8665-afb8793b3ca9" target="_blank" rel="noopener">
+        <p class="tag">Statistical analysis</p>
+        <h3>Customer satisfaction — regression &amp; ANOVA</h3>
+        <p>A 320-respondent survey analyzed with OLS regression (R² = 0.45) to identify satisfaction drivers, plus a one-way ANOVA and Tukey HSD post-hoc test comparing outcomes across support channels.</p>
+        <span class="go">View the full walkthrough →</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="cases">
+    <p class="section-label">See what I've delivered</p>
+    <h2>Real client and research work</h2>
+    <p class="section-dek">Client and institution names are withheld — these describe the project's scope, method, and outcome, not the organization behind it.</p>
+
+    <div class="case" id="case-survey">
+      <p class="kicker">Survey design &amp; analysis</p>
+      <h3>Ethics-climate survey for an internal-integrity assessment</h3>
+      <p class="stats">N = 116 respondents · 49-item instrument</p>
+      <dl>
+        <dt>Client</dt><dd>A regional organization commissioning a confidential internal-integrity assessment (name withheld).</dd>
+        <dt>Challenge</dt><dd>Measure ethics climate, training exposure, and reward-system perception across departments and tenure bands, without an instrument that leads respondents toward a desired answer.</dd>
+        <dt>Approach</dt><dd>Designed a 49-item Likert and open-response instrument, fielded it, cleaned and validated responses, then cross-tabulated by department, rank, and tenure to find where perception gaps were sharpest.</dd>
+        <dt>Delivered</dt><dd>A findings report with department-level breakdowns, revised across multiple stakeholder-feedback rounds before sign-off.</dd>
+      </dl>
+      <div class="tags"><span>Survey Design</span><span>Cross-tab Analysis</span><span>R/Python</span></div>
+    </div>
+
+    <div class="case" id="case-panel">
+      <p class="kicker">Business &amp; panel data analytics</p>
+      <h3>Firm-year panel analytics from public financial disclosures</h3>
+      <p class="stats">N = 20,839 firm-years</p>
+      <dl>
+        <dt>Client</dt><dd>Independent research, self-directed, targeting a peer-reviewed publication.</dd>
+        <dt>Challenge</dt><dd>No ready-made dataset existed for the innovation-accounting framework needed — public disclosure data had to be scraped, matched across sources, and restructured into a firm-year panel before any analysis could start.</dd>
+        <dt>Approach</dt><dd>Built a Python ETL pipeline against public market and disclosure sources, computed a custom innovation-accounting index, then ran panel econometrics across the resulting panel.</dd>
+        <dt>Delivered</dt><dd>A reusable data-collection tool alongside a manuscript now in submission preparation — the pipeline itself stands as a separate, demonstrable software artifact.</dd>
+      </dl>
+      <div class="tags"><span>Python</span><span>Panel Econometrics</span><span>ETL Automation</span></div>
+    </div>
+
+    <div class="case" id="case-meta">
+      <p class="kicker">Research automation</p>
+      <h3>PRISMA-compliant meta-analysis engine</h3>
+      <p class="stats">Screening → effect-size pooling → publication-ready output</p>
+      <dl>
+        <dt>Client</dt><dd>Self-built research tooling, developed to support a peer-reviewed meta-analysis.</dd>
+        <dt>Challenge</dt><dd>Meta-analysis is mostly bookkeeping — screening records against inclusion criteria, logging why each one was dropped at every stage, and converting incompatible statistics into one comparable effect-size metric. Done by hand across hundreds of records, it is slow and nearly impossible to audit.</dd>
+        <dt>Approach</dt><dd>Built a Python engine that runs the whole pipeline end to end: deduplication, stage-by-stage screening with recorded exclusion reasons, effect-size conversion to a common metric, random-effects pooling with heterogeneity statistics, and forest and funnel plot generation.</dd>
+        <dt>Delivered</dt><dd>A reusable engine that regenerates the full analysis and its PRISMA flow diagram from raw records in a single run — changing an inclusion rule means re-running, not rewriting.</dd>
+      </dl>
+      <div class="tags"><span>Python</span><span>Meta-analysis</span><span>Reproducible Pipelines</span></div>
+    </div>
+
+    <div class="case" id="case-scanner">
+      <p class="kicker">Web scraping &amp; market analytics</p>
+      <h3>Marketplace trend scanner with an analytics dashboard</h3>
+      <p class="stats">Unattended daily collection · listings, pricing, ratings, reviews</p>
+      <dl>
+        <dt>Client</dt><dd>Self-directed competitive-intelligence tool tracking a software marketplace.</dd>
+        <dt>Challenge</dt><dd>Marketplace listing data shifts daily and no export exists. Tracking category concentration, pricing moves, and review sentiment over time means capturing snapshots before they are overwritten — every day, without someone remembering to do it.</dd>
+        <dt>Approach</dt><dd>Built a headless-browser scraper that collects listing detail, permissions, ratings, and reviews into a local database on a daily schedule, then a web dashboard on top of it for market-concentration analysis, category breakdowns, and time-series views — plus an LLM tagging pass to normalize inconsistent category labels into a usable taxonomy.</dd>
+        <dt>Delivered</dt><dd>A system that has been collecting on schedule without manual intervention, and a dashboard that converts the accumulated history into readable trend analysis.</dd>
+      </dl>
+      <div class="tags"><span>Headless Scraping</span><span>SQLite</span><span>Dashboard</span><span>LLM Tagging</span></div>
+    </div>
+
+    <div class="case" id="case-report">
+      <p class="kicker">Reporting automation</p>
+      <h3>Survey-to-report automation for recurring analyses</h3>
+      <p class="stats">Raw export in · formatted draft report out</p>
+      <dl>
+        <dt>Client</dt><dd>Built for recurring survey work where the same report structure repeats every cycle.</dd>
+        <dt>Challenge</dt><dd>A repeating survey's analysis is largely identical each round — same descriptives, same cross-tab grid, same chart set — yet rebuilding it by hand costs days per cycle and invites copy-paste errors between the tables and the text describing them.</dd>
+        <dt>Approach</dt><dd>Built a pipeline that reads the raw export, runs the standard descriptive and cross-tabulation battery, renders the chart set, and assembles a formatted report — including an LLM pass that drafts the interpretation paragraphs directly from the computed figures, so the narrative can never drift from the tables.</dd>
+        <dt>Delivered</dt><dd>A tool that turns a raw survey export into a near-final report in one run, reducing a multi-day rebuild to a review-and-edit pass.</dd>
+      </dl>
+      <div class="tags"><span>Python</span><span>Automation</span><span>LLM-assisted Reporting</span></div>
+    </div>
+  </section>
+
+  <section id="methods">
+    <p class="section-label">Methods</p>
+    <h2>What I work with</h2>
+    <div class="methods">
+      <span>Survey instrument design</span>
+      <span>Likert &amp; cross-tab analysis</span>
+      <span>OLS regression</span>
+      <span>ANOVA &amp; post-hoc testing</span>
+      <span>Panel econometrics</span>
+      <span>Data cleaning &amp; ETL</span>
+      <span>Web scraping &amp; automation</span>
+      <span>Text mining &amp; bibliometrics</span>
+      <span>Python · R · Excel</span>
+    </div>
+  </section>
+
+  <footer>
+    <p>Client and institution names are withheld throughout; project descriptions reflect scope, method, and outcome only.</p>
+    <p>Sehoon Park — Data &amp; Survey Analyst</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
